@@ -1,0 +1,131 @@
+Date : 16 August 2025
+ctrl alt and t for the terminal.
+increase font : ctrl shift + (inc) and - to
+reduce it.
+
+to clear the screen : clear and use ctrl+L to
+clear.
+
+ctrl + c will end a process running inside a 
+terminal
+
+ctrl+ z will stop the process
+
+we can use the tab key to complete the names
+of the files and the directory
+
+to close the terminal ctrl shift w
+
+Part 2 to make the files:
+
+where i am actually , user is not a root user
+by the pwd directory
+/home/kali
+kali is the user name
+
+ls will list the files.
+it can be written with other arguments that
+will give us results based on our requirements.
+
+ls -l will give you the components of the
+folder / directory as a human readable list.
+
+all the files 
+ls -a (all the hidden files). start with .
+
+ls -al will all files and in a list
+
+ls -lh will make the display in human readable format the components of the directory
+
+ls -lR will list for us all the files and the internal component.[Recursive listing of all
+the files.]
+
+To navigation to the directory
+
+to make the move backward 1 step
+cd ..
+
+/ is the root directory if the linux file system.
+
+cd ~ will take you back to your user directory which is /home/kali
+
+to make a file touch command is used
+whatis touch
+whatis nano
+
+touch text.txt to create this file on the desktop.
+
+echo will print the line on the terminal
+echo "Hello world"
+
+Now to direct that line into the text file
+that you have created.
+echo "Hello World" > test.txt
+to see the components of the file 
+do cat test.txt
+> will redirect the data to the file.
+
+
+to edit/remove the file 
+cat /etc/passwd > pass.txt
+will obtain the contents of the passwd directory and will store it inside the pass.txt
+which is located at the desktop.
+
+rm command will remove the files
+rm test.txt
+
+to make a directory
+mkdir test
+to do 
+cat /etc/passwd>pass-new.txt
+then will copy the file at the desktop to the
+test directory that we have made currently.
+cp pass-new.txt test
+To delete the folder test and its contents 
+then we have to do:
+rm -R test/
+this means to recursively remove the contents
+of the test folder.
+
+mkdir test -> make a new directory test
+it is currently empty directory and now
+to remove it we will use the rmdir test
+
+
+make the directory folder1
+make the directory folder2
+copy the pass-new.txt to folder1
+and move the pass-new.txt to folder2
+
+to rename the command
+use mv
+mv <original-name> <new-name>
+eg. mv pass.txt pass1.txt
+
+to change the contents also , we are going to use the mv command.
+eg.
+cp pass1.txt ~/Desktop/pass1-copy.txt
+mv pass1.txt pass1.c
+(contents will be preserved but the extension got changed.)
+
+there are 2 editors : like in cmd
+nano and vim
+touch new-file.txt
+nano new-file.txt
+write the content:
+This is my new file.
+i am writing inside it using my terminal.
+cat new-file.txt
+
+now for using the vim editor
+we will write 
+vim new-file.txt
+press i to go in the insert mode.
+then write the contents
+now i am writing new contents inside the vim editor.
+then to save and exit we will
+press esc and then in sequence we will write 
+:wq press enter
+this will save the file and close the vim editor.
+
+
